@@ -1,0 +1,14 @@
+name = "jsp-000304-largest-prime-factor-consecutive-lean"
+version = "0.1.0"
+defaultTargets = ["Jsp000304Closure"]
+
+[[require]]
+name = "gln"
+git = "https://github.com/constantterm/gln"
+rev = "9924a353b78b2920c20fdf585ae0e302d6206451"
+
+[[lean_lib]]
+name = "Jsp000304Core"
+
+[[lean_lib]]
+name = "Jsp000304Closure"
